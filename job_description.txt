@@ -1,0 +1,6 @@
+Nous recherchons un développeur Python ayant une bonne maîtrise du machine learning, de l’analyse de données et du traitement du langage naturel (NLP). 
+Une expérience avec les bibliothèques telles que Scikit-learn, Pandas et NLTK est souhaitée. 
+Le candidat devra aussi être capable de manipuler des fichiers JSON, XML et PDF, et travailler en équipe dans un environnement Agile.
+Compétences : Python, Java, Machine Learning, SQL
+Technologies: Docker; Kubernetes; AWS
+Skills : React, Angular, Node.js
